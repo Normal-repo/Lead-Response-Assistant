@@ -79,11 +79,3 @@ See `output.json` for a sample structured analysis (intent, urgency, missing inf
 
 ---
 
-## Contributing & license
-
-Contributions welcome — open a PR or issue. Add a `LICENSE` if you need an explicit license for this repo.
-
----
-
-Maintainer: repository owner
-
