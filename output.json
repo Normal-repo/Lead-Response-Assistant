@@ -1,0 +1,16 @@
+{
+    "intent": "Request for help/repair",
+    "main_problem": "Leaking roof",
+    "location": "Unknown",
+    "trigger": "Rain",
+    "urgency": "High",
+    "customer_tone": "Urgent/Concerned",
+    "risk_level": "Medium",
+    "missing_information": [
+        "Location of the leak",
+        "Size of the leak",
+        "Cause of the leak",
+        "Customer's location/address",
+        "Type of roof"
+    ]
+}
